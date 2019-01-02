@@ -60,7 +60,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Related IBM Developer content
 
-* [Blog](https://github.com/IBM/swift-cloud-object-storage-example/wiki/blog): Blog written about this code pattern
+* [Blog](https://github.com/IBM/swift-cloud-object-storage-example/wiki/Blog): Blog written about this code pattern
 
 # Related links
 
