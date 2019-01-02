@@ -60,13 +60,9 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Related IBM Developer content
 
-> List any IBM Developer resources that are closely related to this pattern, such as other patterns, blog posts, tutorials, etc..
-
 * [Blog](https://github.com/IBM/swift-cloud-object-storage-example/wiki/blog): Blog written about this code pattern
 
 # Related links
-
-> Provide any non-IBM Developer resources that you need to link to that are NOT components or services
 
 * [Alamofire](https://github.com/Alamofire/Alamofire): Swift HTTP networking library
 
