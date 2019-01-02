@@ -1,1 +1,13 @@
-Blog
+#
+ 
+## Max Shapiro
+
+I have always had an interest in creating an iPhone app; however, I never got around to actually building one. When the opportunity came to build an iPhone app with this code pattern, I took the opportunity without thinking twice. Because this was my first iPhone application, I had to learn Swift.
+
+I started my Swift learning journey by watching Stanford University lectures. I have heard high praise of these lectures and they did not disappoint. I was able to easily follow and understand the lectures. With a basic understanding of Swift and Xcode in hand, I began transitioning my focus onto the specifics of this code pattern which involves integrating Cloud Object Storage. 
+
+Since I had limited experience with Cloud Object Storage (COS), I asked my colleagues who had more experience with COS to help point me in the right direction on how to learn and interact with COS. Their advice was exactly what I needed as I was able to set up my own Bucket on COS and learn how to interact with it from the command line. This helped me understand how I could mimic this interaction for an iPhone app. 
+
+I researched different ways of networking to be able to communicate with the COS Bucket I created. I ultimately decided on using the Alamofire library, because it easily handled what I was trying to accomplish. With the app's functionality now working as intended, I met with a colleague who has experience in iOS development to show him the functionality of my app and get his advice. He helped me with stuff that was not in the learning/research material that I used while creating this app. This included the structure of my app, understanding how to debug in Xcode, explaining how the threads work, and closures. I took all of his advice and implemented it into my project. 
+
+With the functionality and structure of the app where I wanted it, I began to focus more on the UI/UX aspect of the app. I spent time looking at different apps on my own iPhone to see how they were designed and what components and objects they implemented. It was the first time I viewed my apps from a designing perspective rather than a user perspective. With ideas in hand, I began watching YouTube tutorials on how to implement the different objects on the storyboard. In addition, my manager also helped me by providing advice and feedback on the UI. Once I added the constraints and removed the warnings, the iPhone app was done and ready to be a code pattern.
