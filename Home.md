@@ -24,7 +24,7 @@ This code pattern compares the downloading of images from both Cloud Object Stor
 
 # Description
 
-In this Code Pattern, we will look at comparing downloading Atlantic Hurricane Season images from a traditional server ([Wikipedia](https://en.wikipedia.org/wiki/Atlantic_hurricane_season) in this case) and [Cloud Object Storage](https://www.ibm.com/cloud/object-storage) on an iPhone.
+In this Code Pattern, we will look at comparing downloading Atlantic Hurricane Season images from a traditional server ([Wikipedia](https://en.wikipedia.org/wiki/Atlantic_hurricane_season) in this case) and [Cloud Object Storage](https://www.ibm.com/cloud/object-storage) on an iPhone. The images are stored in Cloud Object Storage as objects in one Bucket and a Zip archive in another Bucket.
 
 When the reader has completed this Code Pattern, they will understand how to:
 
@@ -68,7 +68,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 * [Alamofire](https://github.com/Alamofire/Alamofire): Swift HTTP networking library
 
 # Announcement
-> Every pattern must have an announcement post that introduces it. The announcement should explain why the pattern is important or useful. The announcement is an invitation to try the pattern; you can expand on why you created the pattern, discuss any challenges that you overcame, or expand on the technologies that you're using.
 
-> *Announcements should be at least 2-3 paragraphs*
+This code pattern incorporates Cloud Object Storage into a Swift application. This is beneficial for apps that need to handle and store unstructured data. Developers that are looking at incorporating Cloud Object Storage in their apps can use this code pattern as a guide on how to include Cloud Object Storage. 
 
+The app for this code pattern compares downloading Atlantic Hurricane Season images from a traditional server ([Wikipedia](https://en.wikipedia.org/wiki/Atlantic_hurricane_season ) in this case) and [Cloud Object Storage](https://www.ibm.com/cloud/object-storage) on an iPhone. The images are stored in Cloud Object Storage as objects in one Bucket and a Zip archive in another Bucket. 
