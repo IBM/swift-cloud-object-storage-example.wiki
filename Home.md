@@ -24,7 +24,7 @@ This code pattern compares the downloading of images from both Cloud Object Stor
 
 # Description
 
-In this Code Pattern, we will look at comparing downloading Atlantic Hurricane Season images from a traditional server ([Wikipedia](https://en.wikipedia.org/wiki/Atlantic_hurricane_season ) in this case) and Cloud Object Storage on an iPhone.
+In this Code Pattern, we will look at comparing downloading Atlantic Hurricane Season images from a traditional server ([Wikipedia](https://en.wikipedia.org/wiki/Atlantic_hurricane_season) in this case) and [Cloud Object Storage](https://www.ibm.com/cloud/object-storage) on an iPhone.
 
 When the reader has completed this Code Pattern, they will understand how to:
 
@@ -36,7 +36,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 ![](https://github.com/IBM/swift-cloud-object-storage-example/blob/master/readme_images/architecture.png)
 
 1. User interacts with the app to start a download of objects (images) from Cloud Object Storage.
-2. The app makes the necessary calls to Cloud Object Storage to get the access token, list of bucket objects, and finally the objects (images) themselves.
+2. The app makes the necessary calls to Cloud Object Storage to get the access token, list of bucket objects, and download the objects (images).
 3. The images are downloaded and displayed on the app to the user.
 
 # Instructions
