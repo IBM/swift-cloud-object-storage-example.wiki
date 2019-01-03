@@ -64,6 +64,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Related links
 
+* [CocoaPods](https://cocoapods.org): Swift dependency manager
 * [Alamofire](https://github.com/Alamofire/Alamofire): Swift HTTP networking library
 
 # Announcement
