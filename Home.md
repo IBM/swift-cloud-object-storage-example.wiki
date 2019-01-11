@@ -14,22 +14,20 @@ Develop a Swift application with Cloud Object Storage
 
 # Summary
 
-This code pattern compares the downloading of images from both Cloud Object Storage and a traditional server in a Swift application. In addition, this code pattern is run on an iPhone.
+This code pattern integrates the use of Cloud Object Storage in a Swift application. Cloud Object Storage for a mobile application can be used for data archiving, storage, and backup. In addition, it can also be used as scalable, persistent storage for analytics. In this code pattern, Cloud Object Storage is used for storing images. The Swift (iPhone) application compares the downloading of images from both Cloud Object Storage and a traditional server.
 
 # Technologies
 
-* Mobile Development
-* Object Storage
-* Swift
+* [Mobile Development](https://developer.ibm.com/technologies/mobile/)
+* [Object Storage](https://developer.ibm.com/technologies/object-storage/)
+* [Swift](https://developer.ibm.com/technologies/swift/)
 
 # Description
 
-In this Code Pattern, we will look at comparing downloading Atlantic Hurricane Season images from a traditional server ([Wikipedia](https://en.wikipedia.org/wiki/Atlantic_hurricane_season) in this case) and [Cloud Object Storage](https://www.ibm.com/cloud/object-storage) on an iPhone. The images are stored in Cloud Object Storage as objects in one Bucket and a Zip archive in another Bucket.
-
-When the reader has completed this Code Pattern, they will understand how to:
-
-* Create an iOS Swift application
-* Incorporate Cloud Object Storage into a Swift application
+This code pattern compares downloading Atlantic Hurricane Season images from a traditional server (([Wikipedia](https://en.wikipedia.org/wiki/Atlantic_hurricane_season) in this example) and [Cloud Object Storage](https://www.ibm.com/cloud/object-storage) on an iPhone. The images are stored in Cloud Object Storage as objects in one bucket and a compressed file archive in another bucket.
+When you complete this code pattern, you learn the following skills:
+Create an iOS Swift application.
+Incorporate Cloud Object Storage into a Swift application.
 
 # Flow
 
